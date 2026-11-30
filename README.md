@@ -44,17 +44,16 @@ The Interquartile Range (IQR) method was applied separately to each month of the
 
 The IQR boundaries were calculated as:
 
-\[
 IQR=Q_3-Q_1
-\]
 
-\[
+
+
 Lower=Q_1-1.5(IQR)
-\]
 
-\[
+
+
 Upper=Q_3+1.5(IQR)
-\]
+
 
 A total of 110 outliers were removed from the training data.
 
@@ -84,16 +83,10 @@ These features were calculated using historical observations.
 
 **Model B — Six Features**
 
-Model B includes all four features from Model A and two additional seasonal features:
+Model B includes all four features from Model A and two additional seasonal features.
 
-\[
-X_5=\sin\left(\frac{2\pi d}{365.25}\right)
-\]
-
-\[
-X_6=\cos\left(\frac{2\pi d}{365.25}\right)
-\]
-
+X5=sin(2pid/365)
+X6=cos(2pid/365)
 where \(d\) represents the day of the year.
 
 These features represent the annual seasonal cycle and help the model understand the relationship between different times of the year.
