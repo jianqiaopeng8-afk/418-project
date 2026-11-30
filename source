@@ -1,6 +1,3 @@
 
-## Dataset
 
-Historical weather data were collected from the [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api).
-
-**API Endpoint:** https://archive-api.open-meteo.com/v1/archive
+**Data Source:** [Open-Meteo Historical Weather API](https://archive-api.open-meteo.com/v1/archive)
