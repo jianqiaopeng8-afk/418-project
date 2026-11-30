@@ -97,9 +97,11 @@ Both models were developed using the `LinearRegression` function from Scikit-lea
 
 Model A:
 
-\[
-\hat{Y}=b_0+\sum_{i=1}^{4}b_iX_i
-\]
+
+$$
+\hat{Y} = b_0 + b_1X_1 + b_2X_2 + b_3X_3 + b_4X_4
+$$
+
 
 Model B:
 
