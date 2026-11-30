@@ -44,15 +44,18 @@ The Interquartile Range (IQR) method was applied separately to each month of the
 
 The IQR boundaries were calculated as:
 
-IQR=Q_3-Q_1
 
+$$
+IQR = Q_3 - Q_1
+$$
 
+$$
+Lower = Q_1 - 1.5 \times IQR
+$$
 
-Lower=Q_1-1.5(IQR)
-
-
-
-Upper=Q_3+1.5(IQR)
+$$
+Upper = Q_3 + 1.5 \times IQR
+$$
 
 
 A total of 110 outliers were removed from the training data.
