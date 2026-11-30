@@ -111,9 +111,9 @@ $$
 
 Model B:
 
-\[
-\hat{Y}=b_0+\sum_{i=1}^{6}b_iX_i
-\]
+$$
+\hat{Y} = b_0 + \sum_{i=1}^{6} b_i X_i
+$$
 
 Here, \(\hat{Y}\) represents the predicted daily mean temperature, \(b_0\) is the intercept, and \(b_i\) represents the regression coefficients learned during training.
 
