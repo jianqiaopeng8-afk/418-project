@@ -85,8 +85,14 @@ These features were calculated using historical observations.
 
 Model B includes all four features from Model A and two additional seasonal features.
 
-X5=sin(2pid/365)
-X6=cos(2pid/365)
+$$
+X_5 = \sin\left(\frac{2\pi d}{365.25}\right)
+$$
+
+$$
+X_6 = \cos\left(\frac{2\pi d}{365.25}\right)
+$$
+
 where \(d\) represents the day of the year.
 
 These features represent the annual seasonal cycle and help the model understand the relationship between different times of the year.
